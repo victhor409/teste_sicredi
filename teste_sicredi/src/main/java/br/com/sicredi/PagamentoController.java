@@ -1,6 +1,6 @@
-package br.com.toolschallenge;
+package br.com.sicredi;
 
-import static br.com.toolschallenge.PagamentoModels.*;
+import static br.com.sicredi.PagamentoModels.*;
 import jakarta.validation.Valid;
 import java.net.URI;
 import java.util.List;

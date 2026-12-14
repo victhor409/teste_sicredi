@@ -1,4 +1,4 @@
-package br.com.toolschallenge;
+package br.com.sicredi;
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;

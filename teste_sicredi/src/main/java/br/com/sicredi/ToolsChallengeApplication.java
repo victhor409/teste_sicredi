@@ -1,4 +1,4 @@
-package br.com.toolschallenge;
+package br.com.sicredi;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication

@@ -1,4 +1,4 @@
-package br.com.toolschallenge;
+package br.com.sicredi;
 
 import com.fasterxml.jackson.annotation.JsonValue;
 import com.fasterxml.jackson.annotation.JsonCreator;
